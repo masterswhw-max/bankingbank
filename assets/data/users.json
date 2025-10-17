@@ -1,0 +1,52 @@
+[
+  {
+    "username": "johndoe",
+    "password": "Password1",
+    "user": {
+      "name": "John Doe",
+      "email": "john.doe@ezbank.com",
+      "phone": "+1 (555) 123-4567",
+      "address": "123 Main St, New York, NY 10001",
+      "memberSince": "2020-01-15T00:00:00.000Z",
+      "accountType": "Member",
+      "balance": {"checking": 8230.32, "savings": 4220.00, "total": 12450.32},
+      "cards": [
+        {
+          "id": "1",
+          "type": "Debit",
+          "name": "EZ Bank Card",
+          "number": "•••• •••• •••• 1234",
+          "balance": 8230.32,
+          "expiry": "12/28",
+          "status": "Active",
+          "gradientColors": [4284513521, 4286578934]
+        }
+      ]
+    }
+  },
+  {
+    "username": "janesmith",
+    "password": "SecurePass2",
+    "user": {
+      "name": "Jane Smith",
+      "email": "jane.smith@ezbank.com",
+      "phone": "+1 (555) 987-6543",
+      "address": "456 Oak Ave, Los Angeles, CA 90210",
+      "memberSince": "2019-03-22T00:00:00.000Z",
+      "accountType": "Member",
+      "balance": {"checking": 15750.80, "savings": 8900.45, "total": 24651.25},
+      "cards": [
+        {
+          "id": "2",
+          "type": "Debit",
+          "name": "EZ Bank Card",
+          "number": "•••• •••• •••• 5678",
+          "balance": 15750.80,
+          "expiry": "09/27",
+          "status": "Active",
+          "gradientColors": [4284513521, 4286578934]
+        }
+      ]
+    }
+  }
+]
